@@ -1,0 +1,17 @@
+@import url('https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css');
+
+body {
+    color: var(--ctp-mocha-text);
+    background: rgba(var(--ctp-mocha-crust-rgb) / 0.9);
+}
+
+#form-calculadora {
+    display: block;
+    text-align: center;
+}   
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
