@@ -5,5 +5,10 @@ function calcularIdade() {
     console.log(anoNasc);
     console.log(currentYear);
     console.log(idade);
-    document.getElementById("resultado").innerHTML = "Você tem " + (idade) + " anos!";
+    if (anoNasc > currentYear) {
+        window.alert("? Coloca uma idade real caralho")
+    } else {
+        console.log("Calculo feito com sucesso.")
+        document.getElementById("resultado").innerHTML = "Você tem " + (idade) + " anos!";
+    }
 }
