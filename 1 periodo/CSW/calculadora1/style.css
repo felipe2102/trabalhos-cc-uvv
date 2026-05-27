@@ -1,17 +1,24 @@
-@import url('https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css');
-
 body {
-    color: var(--ctp-mocha-text);
-    background: rgba(var(--ctp-mocha-crust-rgb) / 0.9);
+    color: #cdd6f4;
+    background-color: #11111b;
 }
 
 #form-calculadora {
     display: block;
     text-align: center;
+    font-size: 25px;
 }   
+
+#form-calculadora input {
+    font-size: medium;
+}
+#form-calculadora button {
+    font-size: larger;
+}
 
 header {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: x-large;
 }
